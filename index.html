@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Code & Connect: ICT Courseware</title>
+<style>
+body{
+  font-family: Arial, sans-serif;
+  margin:0;
+  background:#f4f6f9;
+}
+
+/* FIXED HEADER */
+header{
+  background:#0d6efd;
+  color:white;
+  text-align:center;
+  padding:15px 20px;
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:1000;
+}
+
+header h1{
+  margin:0;
+  font-size:28px;
+}
+
+header h4{
+  margin:0;
+  font-weight:normal;
+  font-size:16px;
+  opacity:0.9;
+}
+
+/* SIDEBAR */
+.sidebar{
+  width:230px;
+  height:100%;
+  background:#1e2a38;
+  color:white;
+  position:fixed;
+  top:100px;
+  left:0;
+  padding-top:20px;
+}
+
+.sidebar button{
+  width:90%;
+  margin:8px;
+  padding:12px;
+  border:none;
+  background:#2f4054;
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.sidebar button:hover{
+  background:#3f5873;
+}
+
+/* MAIN CONTENT */
+.main{
+  margin-left:240px;
+  margin-top:120px;
+  margin-bottom:80px; /* space for fixed footer */
+  padding:25px;
+  min-height:80vh;
+}
+
+.section{
+  display:none;
+}
+
+.active{
+  display:block;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  margin:10px 0;
+  border-radius:8px;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* COMPUTER PARTS */
+.parts{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:15px;
+}
+
+.part{
+  background:white;
+  padding:15px;
+  text-align:center;
+  border-radius:8px;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+  cursor:pointer;
+}
+
+.part:hover{
+  background:#e8f2ff;
+}
+
+/* QUIZ */
+.question{
+  margin-bottom:15px;
+}
+
+button.submit{
+  background:#007bff;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  cursor:pointer;
+}
+
+button.reset{
+  background:#e74c3c;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  margin-left:10px;
+  cursor:pointer;
+}
+
+.score{
+  font-size:20px;
+  margin-top:10px;
+}
+
+/* ACTIVITY / QUIZ TABS */
+.tab{
+  overflow:hidden;
+  border-bottom:1px solid #ccc;
+  margin-bottom:15px;
+}
+
+.tab button{
+  background:#f1f1f1;
+  float:left;
+  border:none;
+  outline:none;
+  cursor:pointer;
+  padding:10px 20px;
+  transition:0.3s;
+  font-size:16px;
+}
+
+.tab button:hover{
+  background:#ddd;
+}
+
+.tab button.activeTab{
+  background:#0d6efd;
+  color:white;
+}
+
+.tabcontent{
+  display:none;
+  padding:15px 10px;
+  border:1px solid #ccc;
+  border-top:none;
+  border-radius:0 0 8px 8px;
+  background:white;
+}
+
+/* FIXED FOOTER */
+footer{
+  background:#0d6efd;
+  color:white;
+  text-align:center;
+  padding:12px 0;
+  position:fixed;
+  bottom:0;
+  width:100%;
+  font-size:14px;
+  box-shadow:0 -2px 5px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Code & Connect: ICT Courseware</h1>
+  <h4>Learning Hub for Digital Skills</h4>
+</header>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <button onclick="showSection('home')">Home</button>
+  <button onclick="showSection('objectives')">Objectives</button>
+  <button onclick="showSection('gallery')">Lesson</button>
+  <button onclick="showSection('activities')">Activities</button>
+  <button onclick="showSection('quizzes')">Quizzes</button>
+  <button onclick="showSection('about')">About</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+
+<!-- HOME -->
+<div id="home" class="section active">
+  <div class="card">
+    <h2>Welcome to Code & Connect: ICT Courseware</h2>
+    <p>This interactive Code & Connect: ICT Courseware introduces the fundamentals of computing, programming, and digital skills development.</p>
+<p>This is one of the sectors under the Information and Communications Technology (ICT) consisting of preliminary competencies in the specializations of Dot Net and JAVA. This includes Hypertext Mark-up Language (HTML) and Cascading Style Sheets (CSS).</p><br><hr>
+
+
+<h3>COMPONENTS: INFORMATION AND COMMUNICATIONS TECHNOLOGY </h3>
+<h3>SECTOR: COMPUTER PROGRAMMING </h3><hr>
+<h3>CONTENTS</h3>
+    <ul>
+<h4>QUARTER I / III</h4>
+      <li><a href="https://sephtrojan23.github.io/CodeConnect1/">Introduction to Computer Programming</a></li>
+      <li><a href="https://sephtrojan23.github.io/ComputerErgonomics/">Computer Ergonomics</a></li>
+      <li><a href="https://sephtrojan23.github.io/HTML3/">Hypertext Markup Language (HTML)</a></li>
+      <li>HTML Editor</li>
+<li>HTML Heading, Paragraph, Styles and Formatting elements </li>
+<li>Multimedia elements </li>
+<li>HTML Lists </li>
+<li>HTML Tables  </li>
+<li>HTML Forms </li>
+<li>HTML Links  </li>
+<li>Website Development </li>
+    </ul>
+
+ <ul>
+<h4>QUARTER II / IV</h4>
+      <li>Cascading Style Sheets (CSS)  </li>
+      <li>CSS Colors, backgrounds, fonts, and text </li>
+      <li>CSS Borders, Margins and Paddings  (HTML)</li>
+      <li>CSS Icons, Links, List and Tables </li>
+<li>CSS Animations and Transitions</li>
+<li>CSS Box model </li>
+<li>CSS Box shadow and transform</li>
+<li>Basic Interactive Website Development </li>
+    </ul>
+
+
+
+
+  </div>
+</div>
+
+
+<!-- OBJECTIVES -->
+<div id="objectives" class="section">
+  <div class="card">
+    <h2>Course Objectives</h2><br>
+<h3>Performance Standard</h3>
+<p>The learners develop website using HTML in a safe and responsible manner.</p><hr>
+
+<h3>Content Standard</h3>
+<p>The learners demonstrate an understanding of the HTML document editors.</p><hr>
+
+<h3>Learning Competencies</h3>
+<p>The learners utilize an HTML editor in creating HTML documents.</p><hr>
+
+
+
+
+
+
+
+<h3>Objectives</h3>
+    <ul>
+      <li>Identify the different parts of an HTML editor interface such as the menu bar, toolbar, code editor area, and preview panel.</li>
+      <li>Explain the functions and features of an HTML editor used in creating and editing web pages.
+</li>
+      <li>Demonstrate the proper use of an HTML editor to create and save a simple HTML file.
+</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="section">
+  <div class="card">
+    <h2>About</h2>
+    <p>This interactive Code & Connect: ICT Courseware introduces the fundamentals of computing, programming, and digital skills development.</p><br>
+<p>This is one of the sectors under the Information and Communications Technology (ICT) consisting of preliminary competencies in the specializations of Dot Net and JAVA. This includes Hypertext Mark-up Language (HTML) and Cascading Style Sheets (CSS).</p><br>
+    <p>Developed by Mr. Joseph G. Trajano, SHS Teacher for interactive learning, the courseware includes sidebar / navigation bar.</p><br>
+    <p>© 2025 Code & Connect: ICT Courseware | Developed for Santo Domingo Integrated High School</p>
+  </div>
+</div>
+
+
+
+
+<!-- GALLERY -->
+<div id="gallery" class="section">
+  <div class="card">
+
+
+
+<h2>HTML Editor</h2>
+    <ol>
+      <li>user interface</li>
+      <li>features</li>
+    </ol><br><br><br>
+
+<p>HTML editor is an important tool for web development. Understanding its user interface and features helps learners create web pages more efficiently, avoid coding errors, and improve their programming skills.</p>
+
+<p><i><a href="https://drive.google.com/file/d/17OyRT0GP-gBBS9-hU4OVg3yWhvXZm4vl/view?usp=drive_link">see lectures</a></i></p>
+
+  </div>
+</div>
+
+<!-- ACTIVITIES -->
+<div id="activities" class="section">
+  <div class="card">
+    <h2>Activities</h2>
+    <div class="tab">
+      <button class="tablinks activeTab" onclick="openActivity(event,'Activity1')">Activity 1</button>
+      <button class="tablinks" onclick="openActivity(event,'Activity2')">Activity 2</button>
+      <button class="tablinks" onclick="openActivity(event,'Activity3')">Activity 3</button>
+    </div>
+    <div id="Activity1" class="tabcontent" style="display:block;">
+      <h3>Activity 1: Identify the Parts of an HTML Editor</h3>
+      <p>Learners will identify the different parts of an HTML editor interface.</p>
+<img src="T4.png" width = "750" height = "300">
+    </div>
+
+
+
+    <div id="Activity2" class="tabcontent">
+      <h3>Activity 2: Simple HTML Coding Practice</h3>
+<p>Learners will use an HTML editor to create a simple webpage.</p>
+<h2><a href="https://sephtrojans.github.io/sample/">Let's Code!</a></h2>
+
+
+
+    </div>
+    <div id="Activity3" class="tabcontent">
+      <h3>Activity 3: HTML Editor Feature Hunt</h3>
+      <p>Learners will explore and identify important features of an HTML editor.</p>
+<img src="T42.png" width = "750" height = "300">
+
+    </div>
+  </div>
+</div>
+
+<!-- QUIZZES -->
+<div id="quizzes" class="section">
+  <div class="card">
+    <h2>Quizzes</h2>
+    <div class="tab">
+      <button class="tablinks activeTab" onclick="openQuiz(event,'Quiz1')">Quiz 1</button>
+      <button class="tablinks" onclick="openQuiz(event,'Quiz2')">Quiz 2</button>
+      <button class="tablinks" onclick="openQuiz(event,'Quiz3')">Quiz 3</button>
+    </div>
+    <!-- Quiz 1 -->
+    <div id="Quiz1" class="tabcontent" style="display:block;">
+      <div class="question">
+<h3>Multiple Choice</h3>
+<p>Direction: Choose the correct answer.</p>
+<h4><a href="https://forms.gle/xrjUj7K6wsBk87dR9">Answer the Quiz</a></h4>
+      </div>
+</div>
+
+
+    <!-- Quiz 2 -->
+    <div id="Quiz2" class="tabcontent">
+     
+ <div class="question">
+<h3>Multiple Choice</h3>
+<p>Direction: Choose the correct answer.</p>
+<h4><a href="https://forms.gle/xrjUj7K6wsBk87dR9">Answer the Quiz</a></h4>
+    </div>
+</div>
+
+    <!-- Quiz 3 -->
+    <div id="Quiz3" class="tabcontent">
+<div class="question">
+<h3>Multiple Choice</h3>
+<p>Direction: Choose the correct answer.</p>
+<h4><a href="https://forms.gle/xrjUj7K6wsBk87dR9">Answer the Quiz</a></h4>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<footer>
+© 2025 Code & Connect: ICT Courseware | Developed for Santo Domingo Integrated High School
+</footer>
+
+<script>
+function showSection(section){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.getElementById(section).classList.add('active');
+}
+
+function showInfo(text){ alert(text); }
+
+/* Activity Tabs */
+function openActivity(evt, activityName){
+  document.querySelectorAll("#activities .tabcontent").forEach(t=>t.style.display="none");
+  document.querySelectorAll("#activities .tab button").forEach(b=>b.classList.remove("activeTab"));
+  document.getElementById(activityName).style.display="block";
+  evt.currentTarget.classList.add("activeTab");
+}
+
+/* Quiz Tabs */
+function openQuiz(evt, quizName){
+  document.querySelectorAll("#quizzes .tabcontent").forEach(t=>t.style.display="none");
+  document.querySelectorAll("#quizzes .tab button").forEach(b=>b.classList.remove("activeTab"));
+  document.getElementById(quizName).style.display="block";
+  evt.currentTarget.classList.add("activeTab");
+}
+
+/* Quiz submission and reset */
+function submitQuiz(quizId){
+  let score=0;
+  const quizDiv = document.getElementById(quizId);
+  quizDiv.querySelectorAll('input[type=radio]:checked').forEach(ans=>score+=parseInt(ans.value));
+  quizDiv.querySelector(".score").innerHTML="Your Score: "+score;
+}
+function resetQuiz(quizId){
+  const quizDiv = document.getElementById(quizId);
+  quizDiv.querySelectorAll('input[type=radio]').forEach(r=>r.checked=false);
+  quizDiv.querySelector(".score").innerHTML="";
+}
+</script>
+
+</body>
+</html>
